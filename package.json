@@ -1,0 +1,57 @@
+{
+  "name": "dsh-QQntFishbowl",
+  "version": "3.5.43",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "description": "dsh-QQntFishbowl —— 一个住在本机 QQNT 窗口玻璃后面的 QQ 机器人：用 Windows UI 自动化读消息、用 Win32 消息发言，不注入不改包，按账号各自留一份记忆。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "scripts": {
+    "test": "node tools/run-tests.mjs",
+    "test:list": "node tools/run-tests.mjs --list"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "resources",
+    "tests",
+    "tools",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "PRIVACY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "author": {
+    "name": "洛炙羽 与 DeepSeek AI（deepseek-flash）共同开发",
+    "url": "https://github.com/trigger-one"
+  },
+  "contributors": [
+    {
+      "name": "洛炙羽",
+      "url": "https://github.com/trigger-one"
+    },
+    {
+      "name": "DeepSeek AI（deepseek-flash）"
+    }
+  ]
+}

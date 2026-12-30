@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-QQntFishbowl",
+    "description": "dsh-QQntFishbowl — a QQ bot living behind the glass of your own QQNT window: reads via Windows UI Automation, speaks with Win32 messages, remembers per account, and ships a management page in Settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-QQntFishbowl",
+    "description": "dsh-QQntFishbowl：用 Windows UI 自动化操作本机 QQNT 窗口，让模型在后台自己收发 QQ 消息、看图、发表情、按时播报，并在设置页提供管理界面。",
+    "detail": "docs/DETAIL.md"
+  }
+}
